@@ -1,0 +1,21 @@
+data: torch.Size([20000, 2]), bandwidth sigma2=2.818034, T=400
+reusing unconditional checkpoint...
+DDPM steps= 10 mmd2=0.011031
+DDPM steps= 20 mmd2=0.006948
+DDPM steps= 50 mmd2=0.003653
+DDPM steps=100 mmd2=0.002447
+DDPM steps=200 mmd2=0.001834
+DDPM steps=400 mmd2=0.002079
+DDIM steps= 10 mmd2=0.003408
+DDIM steps= 20 mmd2=0.001210
+DDIM steps= 50 mmd2=0.000678
+DDIM steps=100 mmd2=0.000479
+DDIM steps=200 mmd2=0.000453
+DDIM steps=400 mmd2=0.000436
+reusing conditional checkpoint...
+CFG w=0.0 mmd2=0.000188 std=0.2493 acc=0.9271
+CFG w=0.5 mmd2=0.001996 std=0.1329 acc=1.0000
+CFG w=1.0 mmd2=0.004944 std=0.0715 acc=1.0000
+CFG w=2.0 mmd2=0.006564 std=0.0209 acc=1.0000
+CFG w=3.0 mmd2=0.006106 std=0.0061 acc=1.0000
+saved to repro\results
